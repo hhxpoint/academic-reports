@@ -68,10 +68,6 @@ python -m py_compile network-labs/实验*/generate_report.py
 
 ---
 
-## License
-
-MIT License（代码/脚本）；课程模板与图片素材遵循原课程要求。
-
 <!-- project-chart:start -->
 
 ## Project Composition
@@ -80,3 +76,8 @@ MIT License（代码/脚本）；课程模板与图片素材遵循原课程要�
 
 <sub>39 files by type · snapshot 2026-12-02</sub>
 <!-- project-chart:end -->
+
+## License
+
+MIT License（代码/脚本）；课程模板与图片素材遵循原课程要求。
+
