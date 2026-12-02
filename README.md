@@ -71,3 +71,12 @@ python -m py_compile network-labs/实验*/generate_report.py
 ## License
 
 MIT License（代码/脚本）；课程模板与图片素材遵循原课程要求。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/academic-reports" width="100%"></a>
+
+<sub>39 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
